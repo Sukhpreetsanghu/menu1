@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanghu Sweets, Samrala – Menu</title>
+<meta name="theme-color" content="#1a1030">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a1030;--brown:#2a1b0e;--card:#35230f;--red:#c8161d;--orange:#f08a1c;--gold:#ffc83d;--cream:#fff3dc;--mute:#c9b79a}
+*{box-sizing:border-box;margin:0}
+body{font-family:Poppins,system-ui,sans-serif;background:radial-gradient(circle at top,#3a2410,var(--brown) 60%);color:var(--cream);min-height:100vh}
+header{background:linear-gradient(180deg,var(--navy),#2b1a4a);text-align:center;padding:34px 16px 26px;border-bottom:4px solid var(--orange)}
+.brand{font-family:'Playfair Display',serif;font-size:clamp(2rem,9vw,3.4rem);color:var(--gold);letter-spacing:2px;text-shadow:0 3px 12px #0008}
+.tag{color:var(--cream);opacity:.85;font-size:.95rem;margin-top:4px}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.chip{background:#ffffff14;border:1px solid #ffffff30;color:var(--cream);padding:8px 14px;border-radius:99px;font-size:.85rem;text-decoration:none}
+.chip.wa{background:#1fa855;border-color:#1fa855}
+.notice{background:var(--orange);color:#2a1200;text-align:center;font-size:.85rem;font-weight:600;padding:7px 12px}
+.bar{position:sticky;top:0;z-index:10;background:#1a1030ee;backdrop-filter:blur(8px);padding:10px 12px;border-bottom:1px solid #ffffff20}
+.row{max-width:1100px;margin:auto;display:flex;gap:8px}
+.search{flex:1;position:relative}
+.search input{width:100%;padding:11px 38px 11px 14px;border-radius:12px;border:0;font:inherit;background:#fff;color:#222}
+.search button{position:absolute;right:6px;top:6px;border:0;background:none;font-size:1.1rem;cursor:pointer;display:none;color:#555}
+.rf{border:0;background:var(--orange);color:#fff;border-radius:12px;padding:0 14px;font-size:1.1rem;cursor:pointer}
+.rf.spin{animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.tabs{max-width:1100px;margin:10px auto 0;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.tab{flex:none;border:1px solid #ffffff30;background:transparent;color:var(--cream);padding:7px 15px;border-radius:99px;font:inherit;font-size:.85rem;cursor:pointer;transition:.2s}
+.tab.on{background:var(--red);border-color:var(--red);font-weight:600}
+main{max-width:1100px;margin:auto;padding:18px 14px 40px}
+h2{font-family:'Playfair Display',serif;margin:26px 0 12px;display:inline-block;background:linear-gradient(90deg,var(--red),#e0322f);padding:6px 26px;border-radius:6px;font-size:1.25rem;letter-spacing:1px;box-shadow:0 4px 10px #0006}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.item{background:var(--card);border:1px solid #ffffff14;border-radius:16px;padding:14px;display:flex;gap:12px;align-items:center;box-shadow:0 6px 16px #0005;animation:in .4s both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.item img{width:72px;height:72px;border-radius:12px;object-fit:cover;flex:none}
+.info{flex:1;min-width:0}
+.nm{font-weight:500;line-height:1.3}
+.ds{font-size:.78rem;color:var(--mute);margin-top:2px}
+.pr{color:var(--gold);font-weight:600;white-space:nowrap;font-size:1.02rem}
+.vt{display:inline-block;width:14px;height:14px;border:2px solid #1fa855;border-radius:3px;position:relative;margin-right:6px;vertical-align:-2px}
+.vt::after{content:"";position:absolute;inset:2px;border-radius:50%;background:#1fa855}
+.vt.nv{border-color:#d32f2f}.vt.nv::after{background:#d32f2f}
+.best{background:var(--gold);color:#2a1200;font-size:.65rem;font-weight:700;padding:2px 7px;border-radius:99px;margin-left:6px}
+.sk{height:76px;border-radius:16px;background:linear-gradient(90deg,#35230f,#4a3216,#35230f);background-size:200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.msg{text-align:center;padding:40px 10px;color:var(--mute)}
+.msg button{margin-top:10px;background:var(--orange);border:0;color:#fff;padding:9px 18px;border-radius:10px;cursor:pointer;font:inherit}
+footer{background:var(--navy);border-top:4px solid var(--orange);text-align:center;padding:26px 14px;font-size:.9rem;line-height:1.8}
+footer b{color:var(--gold);font-family:'Playfair Display',serif;font-size:1.3rem}
+footer a{color:var(--gold)}
+</style></head>
+<body>
+<header>
+  <div class="brand">SANGHU SWEETS</div>
+  <div class="tag">Samrala · Sweets, Snacks &amp; Fast Food</div>
+  <div class="chips">
+    <a class="chip" href="tel:+917347322644">📞 +91 73473 22644</a>
+    <a class="chip wa" href="https://wa.me/917347322644" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+<div class="notice">⏱ Please wait 15–20 minutes after placing your order.</div>
+<div class="bar"><div class="row">
+  <div class="search"><input id="q" type="search" placeholder="Search dishes…" aria-label="Search"><button id="x" aria-label="Clear">✕</button></div>
+  <button class="rf" id="rf" aria-label="Refresh menu">⟳</button></div>
+  <div class="tabs" id="tabs"></div></div>
+<main id="main"><div class="grid"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></main>
+<footer><b>Sanghu Sweets</b><br>Samrala, Punjab<br>Order now: <a href="tel:+917347322644">+91 73473 22644</a> · <a href="https://wa.me/917347322644" target="_blank" rel="noopener">WhatsApp</a><br><span id="upd"></span></footer>
+<script>
+const $=s=>document.querySelector(s);
+let items=[],cat='All',q='',failed=false;
+const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const money=p=>p?p.replace(/\d+(\.\d+)?/g,n=>'₹'+(+n)):'—';
+function render(){
+  const cats=[...new Set(items.map(i=>i.category))];
+  if(cat!=='All'&&!cats.includes(cat))cat='All';
+  const tabs=$('#tabs');tabs.replaceChildren();
+  ['All',...cats].forEach(c=>{const b=h('button','tab'+(c===cat?' on':''),c);b.onclick=()=>{cat=c;render();scrollTo({top:0,behavior:'smooth'})};tabs.append(b)});
+  const main=$('#main');main.replaceChildren();
+  const term=q.trim().toLowerCase();
+  const list=items.filter(i=>(cat==='All'||i.category===cat)&&(!term||(i.name+' '+i.description+' '+i.category).toLowerCase().includes(term)));
+  if(!list.length){const m=h('div','msg',items.length?'😕 No dishes found. Try a different search.':'Menu is empty right now.');main.append(m);return}
+  let last=null,grid;
+  list.forEach((i,n)=>{
+    if(i.category!==last){last=i.category;main.append(h('h2','',i.category));grid=h('div','grid');main.append(grid)}
+    const c=h('div','item');c.style.animationDelay=Math.min(n*20,300)+'ms';
+    if(i.image){const im=h('img');im.src=i.image;im.alt=i.name;im.loading='lazy';im.onerror=()=>im.remove();c.append(im)}
+    const info=h('div','info'),nm=h('div','nm');
+    nm.append(h('span','vt'+(i.type==='Non-Veg'?' nv':'')),document.createTextNode(i.name));
+    if(i.bestseller)nm.append(h('span','best','★ BESTSELLER'));
+    info.append(nm);if(i.description)info.append(h('div','ds',i.description));
+    c.append(info,h('div','pr',money(i.price)));grid.append(c)});
+}
+async function load(manual){
+  const rf=$('#rf');rf.classList.add('spin');
+  try{
+    const r=await fetch('/api/menu',{cache:'no-store'});if(!r.ok)throw 0;
+    const j=await r.json();items=j.items;failed=false;
+    $('#upd').textContent='Updated '+new Date(j.updated).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+    render();
+  }catch(e){
+    if(!items.length){const m=h('div','msg','⚠️ Could not load the menu. Please check your connection.');const b=h('button','','Try again');b.onclick=()=>load(true);m.append(document.createElement('br'),b);$('#main').replaceChildren(m)}
+    else if(manual)alert('Could not refresh. Showing the last loaded menu.');
+  }finally{setTimeout(()=>rf.classList.remove('spin'),500)}
+}
+$('#q').oninput=e=>{q=e.target.value;$('#x').style.display=q?'block':'none';render()};
+$('#x').onclick=()=>{q='';$('#q').value='';$('#x').style.display='none';render()};
+$('#rf').onclick=()=>load(true);
+load();setInterval(()=>{if(!document.hidden)load()},45000);
+</script></body></html>

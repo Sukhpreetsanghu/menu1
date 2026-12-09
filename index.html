@@ -19,9 +19,17 @@ header{background:linear-gradient(180deg,var(--navy),#2b1a4a);text-align:center;
 .notice{background:var(--orange);color:#2a1200;text-align:center;font-size:.85rem;font-weight:600;padding:7px 12px}
 .bar{position:sticky;top:0;z-index:10;background:#1a1030ee;backdrop-filter:blur(8px);padding:10px 12px;border-bottom:1px solid #ffffff20}
 .row{max-width:1100px;margin:auto;display:flex;gap:8px}
-.search{flex:1;position:relative}
+/* .search{flex:1;position:relative}
 .search input{width:100%;padding:11px 38px 11px 14px;border-radius:12px;border:0;font:inherit;background:#fff;color:#222}
-.search button{position:absolute;right:6px;top:6px;border:0;background:none;font-size:1.1rem;cursor:pointer;display:none;color:#555}
+.search button{position:absolute;right:6px;top:6px;border:0;background:none;font-size:1.1rem;cursor:pointer;display:none;color:#555} */
+.fb{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 14px;border-radius:12px;text-decoration:none;font-weight:600;font-size:.95rem;color:#2a1200;background:linear-gradient(135deg,#ffd75e,var(--gold) 50%,#ffb020);box-shadow:0 0 0 0 #ffc83d99,0 4px 14px #ffc83d55;animation:fbp 2s infinite;transition:transform .2s,filter .2s}
+.fb .st{font-size:1.15rem;display:inline-block;animation:fbs 2.4s ease-in-out infinite}
+.fb:hover,.fb:focus-visible{transform:translateY(-2px) scale(1.02);filter:brightness(1.08);outline:none}
+.fb:active{transform:scale(.97)}
+@keyframes fbp{0%{box-shadow:0 0 0 0 #ffc83d99,0 4px 14px #ffc83d55}70%{box-shadow:0 0 0 12px #ffc83d00,0 4px 14px #ffc83d55}100%{box-shadow:0 0 0 0 #ffc83d00,0 4px 14px #ffc83d55}}
+@keyframes fbs{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(18deg) scale(1.2)}}
+@media (prefers-reduced-motion:reduce){.fb,.fb .st{animation:none}}
+
 .rf{border:0;background:var(--orange);color:#fff;border-radius:12px;padding:0 14px;font-size:1.1rem;cursor:pointer}
 .rf.spin{animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
 .tabs{max-width:1100px;margin:10px auto 0;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
@@ -60,7 +68,8 @@ footer a{color:var(--gold)}
 </header>
 <div class="notice">⏱ Please wait 15–20 minutes after placing your order.</div>
 <div class="bar"><div class="row">
-  <div class="search"><input id="q" type="search" placeholder="Search dishes…" aria-label="Search"><button id="x" aria-label="Clear">✕</button></div>
+  <!-- <div class="search"><input id="q" type="search" placeholder="Search dishes…" aria-label="Search"><button id="x" aria-label="Clear">✕</button></div> -->
+  <a class="fb" href="GOOGLEREVIEWLINK_HERE" target="_blank" rel="noopener noreferrer" aria-label="Leave a review on Google"><span class="st">⭐</span> Feedback</a>
   <button class="rf" id="rf" aria-label="Refresh menu">⟳</button></div>
   <div class="tabs" id="tabs"></div></div>
 <main id="main"><div class="grid"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></main>
@@ -102,8 +111,9 @@ async function load(manual){
     else if(manual)alert('Could not refresh. Showing the last loaded menu.');
   }finally{setTimeout(()=>rf.classList.remove('spin'),500)}
 }
-$('#q').oninput=e=>{q=e.target.value;$('#x').style.display=q?'block':'none';render()};
-$('#x').onclick=()=>{q='';$('#q').value='';$('#x').style.display='none';render()};
+// $('#q').oninput=e=>{q=e.target.value;$('#x').style.display=q?'block':'none';render()};
+// $('#x').onclick=()=>{q='';$('#q').value='';$('#x').style.display='none';render()};
 $('#rf').onclick=()=>load(true);
 load();setInterval(()=>{if(!document.hidden)load()},45000);
 </script></body></html>
+ <!-- updated 2024-06-05T10:30:00Z -->

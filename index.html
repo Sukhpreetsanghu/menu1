@@ -5,7 +5,7 @@
 <title>Sanghu Sweets, Samrala – Menu</title>
 <meta name="theme-color" content="#1a1030">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#1a1030;--brown:#2a1b0e;--card:#35230f;--red:#c8161d;--orange:#f08a1c;--gold:#ffc83d;--cream:#fff3dc;--mute:#c9b79a}
 *{box-sizing:border-box;margin:0}
@@ -16,7 +16,10 @@ header{background:linear-gradient(180deg,var(--navy),#2b1a4a);text-align:center;
 .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
 .chip{background:#ffffff14;border:1px solid #ffffff30;color:var(--cream);padding:8px 14px;border-radius:99px;font-size:.85rem;text-decoration:none}
 .chip.wa{background:#1fa855;border-color:#1fa855}
-.notice{background:var(--orange);color:#2a1200;text-align:center;font-size:.85rem;font-weight:600;padding:7px 12px}
+/* .notice{background:var(--orange);color:#2a1200;text-align:center;font-size:.85rem;font-weight:600;padding:7px 12px} */
+.notice{margin:12px auto;width:calc(100% - 24px);max-width:640px;background:linear-gradient(135deg,#fff3a6,#ffc83d);color:#8a0d11;text-align:center;font-size:clamp(1.05rem,4.5vw,1.25rem);font-weight:800;line-height:1.4;padding:13px 16px;border:3px solid var(--red);border-radius:14px;animation:glow 1.8s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 #ffc83d00;transform:scale(1)}50%{box-shadow:0 0 18px 4px #ffc83daa;transform:scale(1.02)}}
+@media (prefers-reduced-motion:reduce){.notice{animation:none}}
 .bar{position:sticky;top:0;z-index:10;background:#1a1030ee;backdrop-filter:blur(8px);padding:10px 12px;border-bottom:1px solid #ffffff20}
 .row{max-width:1100px;margin:auto;display:flex;gap:8px}
 /* .search{flex:1;position:relative}
